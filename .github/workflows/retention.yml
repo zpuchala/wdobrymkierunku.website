@@ -1,0 +1,41 @@
+name: Retention data (encrypted)
+
+# Run by hand only: the retention curves and stats of every video, for the viewer-simulator pilot in the author's
+# "mapy" repository (scripts/fetch_retention.py). The repository is public, so the JSON is encrypted with the public
+# key scripts/retention_pub.pem (AES-256 with a random key, the key wrapped by RSA-OAEP) before it is uploaded; the
+# private key exists only on the author's computer. The artifact lives one day and is deleted after it is fetched.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v6
+      - name: Fetch retention data
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
+        run: python3 scripts/fetch_retention.py --out out/retention.json
+      - name: Encrypt (nothing readable leaves the runner)
+        run: |
+          umask 077
+          mkdir -p enc
+          openssl rand -hex 32 > out/key.txt
+          openssl enc -aes-256-cbc -pbkdf2 -iter 200000 -salt -in out/retention.json -out enc/retention.json.enc -pass file:out/key.txt
+          openssl pkeyutl -encrypt -pubin -inkey scripts/retention_pub.pem -pkeyopt rsa_padding_mode:oaep \
+            -pkeyopt rsa_oaep_md:sha256 -in out/key.txt -out enc/key.txt.enc
+          rm -f out/retention.json out/key.txt
+          ls -l enc
+      - name: Upload the encrypted data
+        uses: actions/upload-artifact@v4
+        with:
+          name: retention-enc
+          path: enc/
+          retention-days: 1

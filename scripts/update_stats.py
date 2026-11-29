@@ -72,12 +72,16 @@ def access_token():
     return http_json('https://oauth2.googleapis.com/token', data=body)['access_token']
 
 
-def analytics(token, start, end, metrics, dimensions=None, sort=None):
+def analytics(token, start, end, metrics, dimensions=None, sort=None, filters=None, max_results=None):
     q = {'ids': 'channel==MINE', 'startDate': start, 'endDate': end, 'metrics': metrics}
     if dimensions:
         q['dimensions'] = dimensions
     if sort:
         q['sort'] = sort
+    if filters:
+        q['filters'] = filters
+    if max_results:
+        q['maxResults'] = max_results
     url = 'https://youtubeanalytics.googleapis.com/v2/reports?' + urllib.parse.urlencode(q)
     return http_json(url, headers={'Authorization': f'Bearer {token}'})
 
