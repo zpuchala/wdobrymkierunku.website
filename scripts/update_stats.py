@@ -177,6 +177,8 @@ def render(s, today):
         lis.append(f'              <li><span class="lbl">{k}</span><span class="track"><span class="fill{dim}" '
                    f'style="width:{round(100 * v / mx)}%"></span></span><span class="val">{fmt_pct(v)}</span></li>')
     b['age'] = '<ul class="mk-bars">\n' + '\n'.join(lis) + '\n            </ul>'
+    # The core audience in one number (35-44 + 45-54), quoted in sponsorship mails; same 28-day window as the bars.
+    b['age-core'] = f'35–54 lata łącznie: {fmt_pct(s["age"].get("35–44", 0.0) + s["age"].get("45–54", 0.0))}'
 
     b['gender-country'] = (
         f'<div class="mk-big"><b>{round(s["male"])}%</b><span>mężczyźni · {round(s["female"])}% kobiety</span></div>\n'
