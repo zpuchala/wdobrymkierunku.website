@@ -1,22 +1,162 @@
 <!doctype html><html lang="pl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Narty w Alpach • marzec 2027 | W Dobrym Kierunku</title><meta name="description" content="Stacje we Francji i we Włoszech, dwa terminy i cztery osoby. Porównaj koszt tygodnia ze skipassem, dojazd do tras i szanse na dobry śnieg.">
 <style>
 *{box-sizing:border-box}body{margin:0;background:#eff4f6;color:#102e41;font:16px/1.5 system-ui}header{background:#10344a;color:white;position:relative;overflow:hidden}svg{position:absolute;bottom:0;right:0;width:68%;opacity:.85}section,main{width:min(1100px,92%);margin:auto;position:relative}section{padding:28px 0 58px}header a,small,b{font-weight:750;letter-spacing:1.4px;font-size:12px;text-transform:uppercase}header a{color:#aae8e3;text-decoration:none}h1{font-size:clamp(40px,6vw,74px);letter-spacing:-.055em;line-height:1;margin:48px 0 18px}header p{margin:0;max-width:420px}nav,footer,aside{display:flex;flex-wrap:wrap;align-items:center;gap:10px}nav{margin:24px 0 14px}button,footer a{font:inherit;font-weight:650;background:white;color:#12374c;border:1px solid #bfd1d8;padding:10px 15px;border-radius:10px;cursor:pointer;text-decoration:none}button[aria-pressed=true],footer a{background:#10344a;color:white;border-color:#10344a}button:hover,footer a:hover{box-shadow:0 0 0 3px #73d2c6}nav button:last-child{margin-left:auto}aside{background:#d2eee8;padding:17px 20px;border-radius:12px;margin:16px 0 24px}#grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:16px}article{background:white;border-radius:18px;padding:22px;display:flex;flex-direction:column;border:1px solid #dae4e8}article:first-child{border:2px solid #13867c}b,.gain,a{color:#006b63}.warn{color:#a04113}h2{font-size:30px;margin:9px 0 0;letter-spacing:-1px}p{margin:7px 0 12px}article p,details,footer,main>p{font-size:14px}strong{font-size:31px;letter-spacing:-1px}hr{width:100%;border:0;border-top:1px solid #e3eaed;margin:14px 0}em{font-style:normal;color:#526a78;font-size:14px}details{margin:10px 0 20px}summary{cursor:pointer;font-weight:650}footer{margin-top:auto;justify-content:space-between}footer button{padding:9px}main{padding-bottom:55px}main>p{max-width:900px}h3{margin:32px 0 8px}@media(max-width:700px){svg{width:100%;opacity:.45}section{padding-bottom:80px}nav button{flex:1;padding:10px 5px;font-size:14px}nav button:last-child{flex-basis:100%}header p{font-size:14px}}
-</style>
+select{max-width:100%;padding:8px;font:inherit;border:1px solid #bfd1d8;border-radius:6px}article strong{line-height:1.2}</style>
 <header><svg viewBox="0 0 760 300" aria-hidden="true"><path fill="#37647b" d="M0 300 230 115 277 148 435 17 521 102 567 80 760 239V300Z"/><path fill="#e4f7ff" d="M126 200 230 115 277 148 435 17 521 102 567 80 735 219 580 126 595 168 496 110 450 82 481 150 407 80 316 174 337 128 267 186 228 147Z"/><path fill="#205068" d="M80 300 342 175 386 201 482 151 578 216 760 133V300Z"/><path fill="#0b293e" d="M0 300 175 230 340 276 590 205 760 262V300Z"/><path stroke="#ffad72" stroke-dasharray="5 6" stroke-width="3" fill="none" d="M436 18Q360 120 425 132T395 206T468 265L410 300"/><circle cx="436" cy="18" r="7" fill="#ffad72"/></svg><section><a href="/">↖ W Dobrym Kierunku</a><h1>Narty w Alpach</h1><p>Francja i Włochy · marzec 2027 · 4 osoby<br>7 nocy w jednym apartamencie, 6 dni na nartach.<br>Dojazd własny, bez wyżywienia.</p></section></header>
 <main><nav><button id="early">27.02 – 6.03</button><button id="late">6 – 13.03</button><button id="copy">Kopiuj wybór</button></nav>
 <aside id="tip"></aside><p>Pakiety Espace Trans sprawdzone 7.12.2026, apartament Booking w Canazei i osobno kupowane karnety 9.12.2026. Ceny i wolne miejsca wymagają potwierdzenia. Wybierz interesujące Cię stacje i skopiuj zestawienie do rozmowy ze znajomymi.</p>
-<div id="grid"></div><h3>Jak czytać porównanie?</h3><p>Do ceny doliczamy dojazd, wyżywienie, składki, opłatę klimatyczną oraz ewentualne koszty parkingu, sprzątania, pościeli i ubezpieczenia. Rezydencje mogą zablokować zwrotną kaucję.</p><p>Śnieg i tłok to nasze szacunki na podstawie wysokości, ekspozycji i <a href="https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000052416074">francuskiego kalendarza ferii</a>. Strefa B wraca do szkoły 8 marca, więc od poniedziałku w drugim tygodniu spodziewamy się mniej kolejek. Pogodę i stan zjazdów do apartamentów sprawdzimy przed wyjazdem.</p><textarea hidden aria-label="Wybór do skopiowania" style="width:100%;height:140px"></textarea></main>
+<details id="dolomity"><summary>Falcade · ceny i zakres karnetów</summary><p>Tre Valli obejmuje Alpe Lusia i San Pellegrino. Za 6 dni liczymy 333,90 €/os. po 10% rabatu biura od ceny 371 €. Wariant 4+2 kosztuje 405 €/os., pełny Dolomiti Superski 453 €/os. Na Sellarondę z Falcade trzeba dojechać. Wyceny przy kursie 4,20 zł/€, zaokrąglone do pełnych złotych. Dostępność i kurs rozliczeniowy do potwierdzenia.</p><a href="https://www.skiareasanpellegrino.it/wp-content/uploads/2026/10/skipass-ALSP-2026-27.pdf">Cennik ośrodka</a></details><div id="grid"></div><h3>Jak czytać porównanie?</h3><p>Opłaty uwzględnione w cenie podano przy ofertach. Do własnego budżetu dolicz dojazd, posiłki i inne usługi spoza wybranego pakietu. Rezydencje mogą zablokować zwrotną kaucję.</p><p>Śnieg i tłok to nasze szacunki na podstawie wysokości, ekspozycji i <a href="https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000052416074">francuskiego kalendarza ferii</a>. Strefa B wraca do szkoły 8 marca, więc od poniedziałku w drugim tygodniu spodziewamy się mniej kolejek. Pogodę i stan zjazdów do apartamentów sprawdzimy przed wyjazdem.</p><textarea hidden aria-label="Wybór do skopiowania" style="width:100%;height:140px"></textarea></main>
 <script>
 const data=[[72,"Canazei","Appartamenti Cercenà Deluxe",null,2924.6,"55 m² · sypialnia i sofa w salonie","Booking podaje 850 m do gondoli Canazei–Pecol.","Dolomiti Superski obejmuje całą Sellarondę. Cztery karnety dla dorosłych na 7–12 marca kosztują 1812 €. <a href=\"https://mydolomiti.dolomitisuperski.com/dam/jcr%3A92f51c2d-ec03-4c05-9a48-8cf67db8e301/Dolomiti_Superski_Comunicato_Stampa_Inverno_2026_27_Novita_Prezzi.pdf\">Cennik operatora</a>.","Na trasach wokół Belvedere spodziewamy się lepszych warunków rano. Przy gondoli i na łącznikach Sellarondy możliwe kolejki.","","Umiarkowany do dużego","Włochy · Booking","https://www.booking.com/Share-dW1kbo"],[71,"Val Cenis","Les Balcons de Val Cenis Le Haut",2589,1859,"Apartament","Pod rezydencję można wrócić na nartach przy wystarczającej pokrywie.","Val Cenis + jednodniowe wypady do innych stacji HMV. Między stacjami trzeba dojechać.","Dobre perspektywy. Zacienione trasy leśne pomagają przy odwilży i gorszej widoczności.","Umiarkowany","Mały","Nasz wybór","https://www.espacetrans.pl/autokarowe/val%20cenis%20autokar.html"],[70,"Valfréjus","La Turra",2509,1569,"Apartament","60 m do trasy i wyciągu Charmasson.","Valfréjus + HMV. Na urozmaicenie tygodnia warto zaplanować dojazdy do innych stacji.","Dobre powyżej 2000 m. Przy ociepleniu dolny zjazd może mięknąć.","Umiarkowany","Mały","Promocja wygasła","https://www.espacetrans.pl/autokarowe/val%20frejus%20autokar.html"],[65,"Auris","Les Balcons d’Auréa",3369,2199,"2 pokoje","Przy trasach, ok. 100 m do wyciągów.","Alpe d’Huez – Grand Galaxie. Dobry punkt startowy do zwiedzania większego regionu.","Wysoko zwykle dobrze. Na słonecznych stokach najlepiej jeździć rano.","Umiarkowany","Mały do umiarkowanego","Największa obniżka","https://www.espacetrans.pl/autokarowe/alpe%20d%27huez%20autokar.html"],[59,"Tignes","Le Hameau du Borsat",3539,2699,"Studio cab. → studio","Dojście do tras w Val Claret. Dokładną odległość warto potwierdzić.","Tignes i Val d’Isère. W drugim tygodniu cennik wskazuje zwykłe studio zamiast studio cabine.","Bardzo duża szansa na zimowy śnieg wysoko. Przy wietrze odsłonięte trasy mogą być zamykane.","Spory","Umiarkowany","Duży teren","https://www.espacetrans.pl/autokarowe/tignes%20autokar.html"],[55,"Val Thorens","ECO Residences",3239,2999,"Studio","Kilka budynków do wyboru. Potwierdź adres i dojście przed wpłatą.","Val Thorens i Orelle. Rozszerzenie na całe Trzy Doliny za dopłatą.","Bardzo dobre perspektywy dzięki wysokości stacji. Mało osłony przed wiatrem i mgłą.","Duży","Umiarkowany do dużego","Wysoka stacja","https://www.espacetrans.pl/autokarowe/val%20thorens%20autokar.html"],[54,"Les Menuires","Sowell Residences",3629,3669,"2 pokoje","Sektor Brelin, 1850 m. Do potwierdzenia dojście z konkretnego apartamentu.","Les Menuires i Saint-Martin-de-Belleville. Karnet podstawowy nie obejmuje całych Trzech Dolin.","Dobre w górnych sektorach. Niżej po południu możliwy mokry śnieg.","Spory","Umiarkowany","Taniej w lutym","https://www.espacetrans.pl/autokarowe/trzy%20doliny%20autokar.html"]], money=x=>x.toLocaleString('pl-PL')+' zł', selected=new Set(), q=s=>document.querySelector(s);
+
+const italianOffers = [
+  [
+    73,
+    "Casa Falcade",
+    "Dolomity Tour",
+    "Bilo 4",
+    [
+      [
+        "Tre Valli · 6 dni",
+        8969
+      ],
+      [
+        "4 dni lokalnie + 2 dni Dolomiti Superski",
+        10163
+      ],
+      [
+        "Dolomiti Superski · 6 dni",
+        10969
+      ]
+    ],
+    " + taksa",
+    "695 € za apartament, 100 € za sprzątanie i 20 zł TFG za grupę. Taksa płatna na miejscu.",
+    "1,2–1,5 km do gondoli Molino. Przystanek skibusu 50 m od domu.",
+    "https://www.dolomity.com.pl/osrodki-narciarskie/tre-valli-falcade/apartament/id/casa-falcade"
+  ],
+  [
+    74,
+    "Ciasa Molino",
+    "Dolomity Tour",
+    "Bilo 4",
+    [
+      [
+        "Tre Valli · 6 dni",
+        10523
+      ]
+    ],
+    " + taksa",
+    "1065 € za apartament, 100 € za sprzątanie i 20 zł TFG za grupę. Taksa płatna na miejscu.",
+    "Bezpośrednio przy wyciągach w Molino.",
+    "https://www.dolomity.com.pl/osrodki-narciarskie/tre-valli-falcade/apartament/id/ciasa-molino"
+  ],
+  [
+    75,
+    "Residence Panorama",
+    "Dolomity Tour",
+    "Bilo 4",
+    [
+      [
+        "Tre Valli · 6 dni",
+        10535
+      ]
+    ],
+    "",
+    "1126 € za apartament. Suma obejmuje sprzątanie, 42 € taksy i 20 zł TFG za grupę.",
+    "Na stoku Falcade–Caverson, na wysokości 1550 m. Około 4,5 km od centrum Falcade.",
+    "https://www.dolomity.com.pl/osrodki-narciarskie/tre-valli-falcade/apartament/id/panorama-falcade"
+  ],
+  [
+    76,
+    "El Tobia",
+    "Primoris Travel",
+    "Pera di Fassa",
+    [
+      [
+        "Dolomiti Superski · 6 dni",
+        12840
+      ]
+    ],
+    " + opłaty",
+    "3210 zł/os. Dodatkowo sprzątanie od 40 € za apartament i taksa ok. 1,50 €/os. za noc.",
+    "Skibus do wyciągów w Pozza di Fassa, skąd można dojechać trasami w stronę Sellarondy.",
+    "https://www.primoris.pl/oferta/wyjazdy-na-narty/wlochy-val-di-fassa-el-tobia-apartamenty"
+  ],
+  [
+    77,
+    "Civetta",
+    "SnowShow",
+    "Italian Family Heaven · Zoldo",
+    [
+      [
+        "Civetta · 6 dni",
+        12760
+      ],
+      [
+        "4 dni Civetta + 2 dni Dolomiti Superski",
+        14160
+      ],
+      [
+        "Dolomiti Superski · 6 dni",
+        14760
+      ]
+    ],
+    "",
+    "Uwzględniono 150 zł/os. zniżki za dojazd własny, cztery zajęte miejsca i cenę promocyjną. Zakres dodatkowych opłat według rezerwacji.",
+    "Residence Civetta ok. 200 m od stoków. Druga opcja zakwaterowania ok. 500 m.",
+    "https://snowshow.pl/wyjazdy/wlochy/civetta/family/06-03-2027"
+  ],
+  [
+    78,
+    "Pampeago",
+    "TenTenis",
+    "Hotel Alpino · Varena",
+    [
+      [
+        "Ski Center Latemar · 6 dni",
+        19560
+      ]
+    ],
+    " + taksa",
+    "4890 zł/os. za hotel, śniadania, obiadokolacje i karnet. Dodatkowo taksa 3 €/os. za noc, dojazd i ubezpieczenie.",
+    "Nocleg w Varenie, jazda w Ski Center Latemar.",
+    "https://www.tentenis.pl/wszystkie-wyjazdy/wyjazd-narciarski-pampeago/"
+  ]
+];
+const passChoice = new Map();
+const groupPrice = amount => money(Math.round(amount));
+function italianPrice(offer) {
+  return offer[4][passChoice.get(offer[0]) || 0];
+}
+function italianCard(offer) {
+  const [id, name, agent, room, options, fees, terms, access, url] = offer;
+  const [pass, total] = italianPrice(offer);
+  const control = options.length === 1 ? pass : `<select data-pass="${id}" aria-label="Karnet dla ${name}">${options.map(([label], index) => `<option value="${index}" ${label === pass ? 'selected' : ''}>${label}</option>`).join('')}</select>`;
+  return `<article><b>${agent}</b><h2>${name}</h2><em>${room}</em><hr><small>Karnet w wycenie</small><p>${control}</p><strong>${groupPrice(total)}${fees}</strong><em>za 4 osoby · ok. ${groupPrice(total/4)} / os.</em><p>${terms}</p><hr><small>Dostęp do stoku</small><p>${access}</p><footer><a href="${url}" target="_blank" rel="noopener">Oferta ↗</a><button data-id="${id}" aria-pressed="${selected.has(id)}">${selected.has(id)?'✓ Wybrano':'+ Wybierz'}</button></footer></article>`;
+}
+
 let w=location.hash==='#luty'?0:1;
 function render(){
 q('#early').setAttribute('aria-pressed',!w);q('#late').setAttribute('aria-pressed',!!w);
 q('#tip').textContent=w?'Wybralibyśmy Val Cenis. Za 7436 zł cała czwórka ma nocleg przy trasie i skipassy. Zostaje nam 2920 zł względem wcześniejszego tygodnia.':'Jeśli możemy przesunąć wyjazd o tydzień, w Auris zaoszczędzimy 4680 zł we czwórkę. Tylko Les Menuires wypada taniej w pierwszym terminie.';
 q('#grid').innerHTML=data.filter(row => row[3+w] != null).map(([id,name,hotel,a,b,room,access,pass,snow,c,d,tag,url])=>{
 let price=w?b:a,diff=(a-b)*4*(w?1:-1),old=id===70;
-return `<article><b class="${old?'warn':''}">${tag}</b><h2>${name}</h2><em>${hotel} · ${room}</em><hr><strong>${id===72?'ok. ':''}${money(price*4)} ${old?'*':''}</strong><em>za 4 osoby · ${money(price)} / os.</em><p class="${diff>0?'gain':'warn'}">${id===72?'4088 zł za apartament + 4 × 453 € za karnety. Suma orientacyjna przy założeniu 4,20 zł/€. Zwrotna kaucja 150 €.':old?'* Cena historyczna. Promocja do 30.09.2026.':money(Math.abs(diff))+(diff>0?' taniej':' drożej')+' niż '+(w?'27 lutego':'6 marca')}</p><hr><small>Dostęp do stoku</small><p>${access}</p><small>Przewidywany tłok · ${w?d:c}</small><p>${snow}</p><details><summary>Co obejmuje skipass?</summary><p>${pass}</p></details><footer><a href="${url}" target="_blank" rel="noopener">Oferta ↗</a><button data-id="${id}" aria-pressed="${selected.has(id)}">${selected.has(id)?'✓ Wybrano':'+ Wybierz'}</button></footer></article>`}).join('');
+const originalCard = `<article><b class="${old?'warn':''}">${tag}</b><h2>${name}</h2><em>${hotel} · ${room}</em><hr><strong>${id===72?'ok. ':''}${money(price*4)} ${old?'*':''}</strong><em>za 4 osoby · ${money(price)} / os.</em><p class="${diff>0?'gain':'warn'}">${id===72?'4088 zł za apartament + 4 × 453 € za karnety. Suma orientacyjna przy założeniu 4,20 zł/€. Zwrotna kaucja 150 €.':old?'* Cena historyczna. Promocja do 30.09.2026.':money(Math.abs(diff))+(diff>0?' taniej':' drożej')+' niż '+(w?'27 lutego':'6 marca')}</p><hr><small>Dostęp do stoku</small><p>${access}</p><small>Przewidywany tłok · ${w?d:c}</small><p>${snow}</p><details><summary>Co obejmuje skipass?</summary><p>${pass}</p></details><footer><a href="${url}" target="_blank" rel="noopener">Oferta ↗</a><button data-id="${id}" aria-pressed="${selected.has(id)}">${selected.has(id)?'✓ Wybrano':'+ Wybierz'}</button></footer></article>`;
+return id === 72 ? originalCard + italianOffers.map(italianCard).join('') : originalCard;
+}).join('');
+q('#dolomity').hidden = !w;
 q('#copy').textContent='Kopiuj wybór ('+selected.size+')';q('textarea').hidden=true}
-for(const [i,s] of ['#early','#late'].entries())q(s).onclick=()=>{w=i;if (!w) selected.delete(72);history.replaceState(null,'',w?'#marzec':'#luty');render()};
+for(const [i,s] of ['#early','#late'].entries())q(s).onclick=()=>{w=i;if (!w) [72,...italianOffers.map(offer => offer[0])].forEach(id => selected.delete(id));history.replaceState(null,'',w?'#marzec':'#luty');render()};
+q('#grid').onchange = e => {
+  if (!e.target.dataset.pass) return;
+  const id = Number(e.target.dataset.pass);
+  passChoice.set(id, Number(e.target.value));
+  render();
+  q('[data-pass="'+id+'"]').focus();
+};
 q('#grid').onclick=e=>{let id=+e.target.dataset.id;if(!id)return;selected.has(id)?selected.delete(id):selected.add(id);e.target.textContent=selected.has(id)?'✓ Wybrano':'+ Wybierz';e.target.setAttribute('aria-pressed',selected.has(id));q('#copy').textContent='Kopiuj wybór ('+selected.size+')'};
-q('#copy').onclick=async()=>{if(!selected.size){q('#copy').textContent='Najpierw wybierz stację';return}let s=['Narty 2027 · '+q('nav [aria-pressed=true]').textContent+' · 4 osoby ze skipassem',...data.filter(r=>selected.has(r[0])).map(r=>r[1]+' — '+(r[0]===72?'ok. ':'')+money(r[3+w]*4)+(r[0]===70?' (promocja wygasła)':'')),'Ceny do potwierdzenia','https://wdobrymkierunku.eu/narty-marzec-2027/'+(w?'#marzec':'#luty')].join('\n');try{await navigator.clipboard.writeText(s);q('#copy').textContent='Skopiowano ✓'}catch{let t=q('textarea');t.hidden=false;t.value=s;t.focus();t.select()}};render()
+q('#copy').onclick=async()=>{if(!selected.size){q('#copy').textContent='Najpierw wybierz stację';return}let s=['Narty 2027 · '+q('nav [aria-pressed=true]').textContent+' · 4 osoby ze skipassem',...data.filter(r=>selected.has(r[0])).map(r=>r[1]+' — '+(r[0]===72?'ok. ':'')+money(r[3+w]*4)+(r[0]===70?' (promocja wygasła)':'')),...italianOffers.filter(offer => selected.has(offer[0])).map(offer => {
+  const [pass, total] = italianPrice(offer);
+  return offer[1]+' — '+pass+' — '+groupPrice(total)+offer[5];
+}),'Ceny do potwierdzenia','https://wdobrymkierunku.eu/narty-marzec-2027/'+(w?'#marzec':'#luty')].join('\n');try{await navigator.clipboard.writeText(s);q('#copy').textContent='Skopiowano ✓'}catch{let t=q('textarea');t.hidden=false;t.value=s;t.focus();t.select()}};render()
 </script></html>
