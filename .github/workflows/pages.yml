@@ -9,6 +9,7 @@ on:
   workflow_dispatch:
 
 permissions:
+  actions: read
   contents: read
   pages: write
   id-token: write
@@ -33,6 +34,18 @@ jobs:
         with:
           name: github-pages-${{ github.run_attempt }}
           path: ./site
+      - name: Wait for the uploaded artifact to appear in the Actions API
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ARTIFACT_NAME: github-pages-${{ github.run_attempt }}
+        run: |
+          for attempt in {1..24}; do
+            count=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?name=$ARTIFACT_NAME" --jq '.artifacts | length')
+            if [[ "$count" == "1" ]]; then exit 0; fi
+            sleep 5
+          done
+          echo "::error::Uploaded artifact $ARTIFACT_NAME did not appear in the Actions API"
+          exit 1
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
