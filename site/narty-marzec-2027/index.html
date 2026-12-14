@@ -1,18 +1,23 @@
 <!doctype html><html lang="pl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Narty w Alpach • marzec 2027 | W Dobrym Kierunku</title><meta name="description" content="Pełny Dolomiti Superski, dwa terminy i cztery osoby. Porównaj Dolomity, Val d’Isère i Alpe d’Huez, koszt tygodnia ze skipassem, dojazd do tras i szanse na dobry śnieg.">
 <style>
-*{box-sizing:border-box}body{margin:0;background:#eff4f6;color:#102e41;font:16px/1.5 system-ui}header{background:#10344a;color:white;position:relative;overflow:hidden}header>svg{position:absolute;bottom:0;right:0;width:68%;opacity:.85}section,main{width:min(1100px,92%);margin:auto;position:relative}section{padding:28px 0 58px}header a,small,b{font-weight:750;letter-spacing:1.4px;font-size:12px;text-transform:uppercase}header a{color:#aae8e3;text-decoration:none}h1{font-size:clamp(40px,6vw,74px);letter-spacing:-.055em;line-height:1;margin:48px 0 18px}header p{margin:0;max-width:420px}nav,footer,aside{display:flex;flex-wrap:wrap;align-items:center;gap:10px}nav{margin:24px 0 14px}button,footer a{font:inherit;font-weight:650;background:white;color:#12374c;border:1px solid #bfd1d8;padding:10px 15px;border-radius:10px;cursor:pointer;text-decoration:none}button[aria-pressed=true],footer a{background:#10344a;color:white;border-color:#10344a}button:hover,footer a:hover{box-shadow:0 0 0 3px #73d2c6}nav button:last-child{margin-left:auto}aside{background:#d2eee8;padding:17px 20px;border-radius:12px;margin:16px 0 24px}#grid,#frGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:16px}article{background:white;border-radius:18px;padding:22px;display:flex;flex-direction:column;border:1px solid #dae4e8}article:first-child{border:2px solid #13867c}b,.gain,a{color:#006b63}.warn{color:#a04113}h2{font-size:30px;margin:9px 0 0;letter-spacing:-1px}p{margin:7px 0 12px}article p,details,footer,main>p{font-size:14px}strong{font-size:31px;letter-spacing:-1px}hr{width:100%;border:0;border-top:1px solid #e3eaed;margin:14px 0}em{font-style:normal;color:#526a78;font-size:14px}details{margin:10px 0 20px}summary{cursor:pointer;font-weight:650}footer{margin-top:auto;justify-content:space-between}footer button{padding:9px}main{padding-bottom:55px}main>p{max-width:900px}h3{margin:32px 0 8px}@media(max-width:700px){header>svg{width:100%;opacity:.45}section{padding-bottom:80px}nav button{flex:1;padding:10px 5px;font-size:14px}nav button:last-child{flex-basis:100%}header p{font-size:14px}}
-select{max-width:100%;padding:8px;font:inherit;border:1px solid #bfd1d8;border-radius:6px}article strong{line-height:1.2}#skiAccess{width:100%;padding:12px 0 25px}.geoTable{overflow-x:auto}.geoTable table{border-collapse:collapse;font-size:14px;background:white;min-width:790px}.geoTable th,.geoTable td{text-align:left;padding:10px;border-bottom:1px solid #d6e0e5;vertical-align:top}.geoTable thead{background:#12384c;color:white}.geoTable th span{display:block;font-weight:400}.geoTable th:first-child{min-width:160px}#mapViews{margin:8px 0}#skiMap{height:400px;border-radius:12px;background:#dfeeed;position:relative;isolation:isolate}#skiMap>svg{position:static;width:100%;opacity:1}#mapKey{display:flex;flex-wrap:wrap;gap:6px;padding:8px 0}#mapKey a{font-size:13px;padding:4px 8px;background:white}.geoPin{display:grid;place-items:center;width:25px;height:25px;border:2px solid white;border-radius:50%;background:#006b63;color:white;font:700 13px system-ui}.geoTarget{background:#924013;border-radius:3px}#skiMap .leaflet-control-attribution a{text-transform:none;letter-spacing:normal}#francja{width:100%;padding:20px 0;scroll-margin-top:12px}#frGrid h3{font-size:26px;margin:6px 0}#frGrid{margin-top:16px}#frGrid article:first-child{border-color:#13867c}.jump{display:flex;flex-wrap:wrap;gap:14px;font-weight:650}#frGrid strong{font-size:29px}#frGrid hr{width:100%}</style><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+*{box-sizing:border-box}body{margin:0;background:#eff4f6;color:#102e41;font:16px/1.5 system-ui}header{background:#10344a;color:white;position:relative;overflow:hidden}header>svg{position:absolute;bottom:0;right:0;width:68%;opacity:.85}section,main{width:min(1100px,92%);margin:auto;position:relative}section{padding:28px 0 58px}header a,small,b{font-weight:750;letter-spacing:1.4px;font-size:12px;text-transform:uppercase}header a{color:#aae8e3;text-decoration:none}h1{font-size:clamp(40px,6vw,74px);letter-spacing:-.055em;line-height:1;margin:48px 0 18px}header p{margin:0;max-width:420px}nav,footer,aside{display:flex;flex-wrap:wrap;align-items:center;gap:10px}nav{margin:24px 0 14px}button,footer a{font:inherit;font-weight:650;background:white;color:#12374c;border:1px solid #bfd1d8;padding:10px 15px;border-radius:10px;cursor:pointer;text-decoration:none}button[aria-pressed=true],footer a{background:#10344a;color:white;border-color:#10344a}button:hover,footer a:hover{box-shadow:0 0 0 3px #73d2c6}nav button:last-child{margin-left:auto}aside{background:#d2eee8;padding:17px 20px;border-radius:12px;margin:16px 0 24px}#grid,#frGrid,#valGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:16px}article{background:white;border-radius:18px;padding:22px;display:flex;flex-direction:column;border:1px solid #dae4e8}article:first-child{border:2px solid #13867c}b,.gain,a{color:#006b63}.warn{color:#a04113}h2{font-size:30px;margin:9px 0 0;letter-spacing:-1px}p{margin:7px 0 12px}article p,details,footer,main>p{font-size:14px}strong{font-size:31px;letter-spacing:-1px}hr{width:100%;border:0;border-top:1px solid #e3eaed;margin:14px 0}em{font-style:normal;color:#526a78;font-size:14px}details{margin:10px 0 20px}summary{cursor:pointer;font-weight:650}footer{margin-top:auto;justify-content:space-between}footer button{padding:9px}main{padding-bottom:55px}main>p{max-width:900px}h3{margin:32px 0 8px}@media(max-width:700px){header>svg{width:100%;opacity:.45}section{padding-bottom:80px}nav button{flex:1;padding:10px 5px;font-size:14px}nav button:last-child{flex-basis:100%}header p{font-size:14px}}
+select{max-width:100%;padding:8px;font:inherit;border:1px solid #bfd1d8;border-radius:6px}article strong{line-height:1.2}#skiAccess{width:100%;padding:12px 0 25px}.geoTable{overflow-x:auto}.geoTable table{border-collapse:collapse;font-size:14px;background:white;min-width:790px}.geoTable th,.geoTable td{text-align:left;padding:10px;border-bottom:1px solid #d6e0e5;vertical-align:top}.geoTable thead{background:#12384c;color:white}.geoTable th span{display:block;font-weight:400}.geoTable th:first-child{min-width:160px}#mapViews{margin:8px 0}#skiMap{height:400px;border-radius:12px;background:#dfeeed;position:relative;isolation:isolate}#skiMap>svg{position:static;width:100%;opacity:1}#mapKey{display:flex;flex-wrap:wrap;gap:6px;padding:8px 0}#mapKey a{font-size:13px;padding:4px 8px;background:white}.geoPin{display:grid;place-items:center;width:25px;height:25px;border:2px solid white;border-radius:50%;background:#006b63;color:white;font:700 13px system-ui}.geoTarget{background:#924013;border-radius:3px}#skiMap .leaflet-control-attribution a{text-transform:none;letter-spacing:normal}#francja{width:100%;padding:20px 0;scroll-margin-top:12px}#frGrid h3{font-size:26px;margin:6px 0}#frGrid{margin-top:16px}#frGrid article:first-child{border-color:#13867c}.jump{display:flex;flex-wrap:wrap;gap:14px;font-weight:650}#frGrid strong{font-size:29px}#frGrid hr{width:100%}#valMap{height:290px;isolation:isolate;border-radius:12px;margin:15px 0}#valMap:empty{display:none}#valGrid h3{margin:6px 0;font-size:23px}#valGrid{margin-bottom:26px}#valdisere{scroll-margin-top:12px}#valGrid hr{width:100%}</style><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <header><svg viewBox="0 0 760 300" aria-hidden="true"><path fill="#37647b" d="M0 300 230 115 277 148 435 17 521 102 567 80 760 239V300Z"/><path fill="#e4f7ff" d="M126 200 230 115 277 148 435 17 521 102 567 80 735 219 580 126 595 168 496 110 450 82 481 150 407 80 316 174 337 128 267 186 228 147Z"/><path fill="#205068" d="M80 300 342 175 386 201 482 151 578 216 760 133V300Z"/><path fill="#0b293e" d="M0 300 175 230 340 276 590 205 760 262V300Z"/><path stroke="#ffad72" stroke-dasharray="5 6" stroke-width="3" fill="none" d="M436 18Q360 120 425 132T395 206T468 265L410 300"/><circle cx="436" cy="18" r="7" fill="#ffad72"/></svg><section><a href="/">↖ W Dobrym Kierunku</a><h1>Narty w Alpach</h1><p>Włochy i Francja · marzec 2027 · 4 osoby<br>7 nocy w jednym apartamencie, 6 dni na nartach.<br>Dojazd własny, bez wyżywienia.</p></section></header>
 <main><nav><button id="early">27.02 – 6.03</button><button id="late">6 – 13.03</button><button id="copy">Kopiuj wybór</button></nav>
-<div class="jump"><a href="#grid">Oferty włoskie</a><a href="#francja">Francja · Val d’Isère i Alpe d’Huez ↓</a><a href="#mapViews">Mapa Sellarondy</a></div><aside id="tip"></aside><p>W cenach uwzględniamy nocleg i sześciodniowy karnet dla czterech dorosłych. We Włoszech to Dolomiti Superski, we Francji pełny karnet na wybrany region. Ceny i wolne miejsca wymagają potwierdzenia. Wybierz interesujące Cię stacje i skopiuj zestawienie do rozmowy ze znajomymi.</p>
+<div class="jump"><a href="#grid">Oferty włoskie</a><a href="#francja">Francja · Val d’Isère i Alpe d’Huez ↓</a><a id="valJump" href="#valdisere">Val d’Isère · 5 apartamentów</a><a href="#mapViews">Mapa Sellarondy</a></div><aside id="tip"></aside><p>W cenach uwzględniamy nocleg i sześciodniowy karnet dla czterech dorosłych. We Włoszech to Dolomiti Superski, we Francji pełny karnet na wybrany region. Ceny i wolne miejsca wymagają potwierdzenia. Wybierz interesujące Cię stacje i skopiuj zestawienie do rozmowy ze znajomymi.</p>
 <details id="dolomity"><summary>Jak liczymy pełny Dolomiti Superski?</summary><p>W Falcade i Canazei do noclegu doliczamy 4 × 453 € za sześć dni, przy kursie 4,20 zł/€. Primoris zawiera pełny karnet w pakiecie. W Civetcie cena obejmuje rozszerzenie SnowShow o 500 zł/os. Na Sellarondę z Falcade i Civetty trzeba dojechać.</p></details><section id="skiAccess"><h2>Dolomity · dokąd dojedziemy na nartach?</h2><p>Canazei ma bezpośrednie wejście do sieci tras łączącej Sellarondę, Marmoladę i Val Gardenę. Kilometry w tabeli opisują lokalny sektor przy pierwszym wyciągu. W Canazei i po starcie z Buffaure można kontynuować jazdę poza ten sektor.</p><div class="geoTable"><table><thead><tr><th>Nocleg i pierwszy wyciąg</th><th>Lokalne trasy</th><th>Sellaronda</th><th>Marmolada</th><th>Val Gardena</th></tr></thead><tbody><tr data-weekplace="72"><th>1. Cercenà Deluxe<span>Canazei · 850 m do gondoli Canazei–Pecol według Booking.</span></th><td>33 km · Belvedere–Col Rodella</td><td>Gondolą na Pecol, dalej na Belvedere i pętlę.<br><em>Do gondoli w Canazei: ok. 1 km w linii prostej.</em></td><td>Przez sektor Arabby i Passo Padon do dolnej stacji Malga Ciapela.<br><em>Do Malga Ciapela: ok. 12 km w linii prostej.</em></td><td>Przez Col Rodella i Passo Sella do Plan de Gralba.</td></tr><tr data-weekplace="73"><th>2. Casa Falcade<span>Centrum Falcade · położenie orientacyjne. Skibus 50 m od domu, gondola Molino ok. 1,2–1,5 km.</span></th><td>60 km · Falcade–San Pellegrino</td><td>Z centrum Falcade ok. 36 km drogą do Arabby na pętli.<br><em>Do Arabby: ok. 16 km w linii prostej.</em></td><td>Z centrum Falcade ok. 30 km drogą do dolnej stacji Malga Ciapela.<br><em>Do Malga Ciapela: ok. 9 km w linii prostej.</em></td><td>Najpierw transfer do sieci Sellarondy, np. do Arabby lub Canazei.</td></tr><tr data-weekplace="74"><th>3. Ciasa Molino<span>Falcade · nocleg przy gondoli Molino–Le Buse.</span></th><td>60 km · Falcade–San Pellegrino</td><td>Z centrum Falcade ok. 36 km drogą do Arabby na pętli.<br><em>Do Arabby: ok. 17 km w linii prostej.</em></td><td>Z centrum Falcade ok. 30 km drogą do dolnej stacji Malga Ciapela.<br><em>Do Malga Ciapela: ok. 10 km w linii prostej.</em></td><td>Najpierw transfer do sieci Sellarondy, np. do Arabby lub Canazei.</td></tr><tr data-weekplace="75"><th>4. Residence Panorama<span>Caverson · nocleg na stoku, ok. 4,5 km od centrum Falcade.</span></th><td>60 km · Falcade–San Pellegrino</td><td>Z centrum Falcade ok. 36 km drogą do Arabby na pętli.<br><em>Do Arabby: ok. 16 km w linii prostej.</em></td><td>Z centrum Falcade ok. 30 km drogą do dolnej stacji Malga Ciapela.<br><em>Do Malga Ciapela: ok. 10 km w linii prostej.</em></td><td>Najpierw transfer do sieci Sellarondy, np. do Arabby lub Canazei.</td></tr><tr data-weekplace="76"><th>5. El Tobia<span>Pera di Fassa · orientacyjnie według Casa El Tobià przy Strada Dolomites. Budynek do potwierdzenia z Primoris.</span></th><td>23 km · Buffaure–Ciampac</td><td>Skibusem do Pozza–Buffaure. Dalej na nartach i wyciągami przez Ciampac, Albę i Col dei Rossi do pętli.<br><em>Do gondoli w Canazei: ok. 8 km w linii prostej.</em></td><td>Po dojeździe do Buffaure przez Albę i Belvedere, następnie sektor Arabby i Padon. Długa wycieczka z powrotem.<br><em>Do Malga Ciapela: ok. 17 km w linii prostej.</em></td><td>Po dojeździe do Buffaure przez Albę i Sellarondę w stronę Passo Sella.</td></tr><tr data-weekplace="77"><th>6. Residence Civetta<span>Pecol · wskazany wariant SnowShow. Inne budynki mogą mieć inne położenie.</span></th><td>72 km · Civetta</td><td>Trasami do Alleghe, stamtąd ok. 20 km drogą do Arabby.<br><em>Do Arabby: ok. 22 km w linii prostej.</em></td><td>Z Alleghe ok. 13 km drogą do kolejki w Malga Ciapela. Na mapie operatora jest płatny skibus.<br><em>Do Malga Ciapela: ok. 17 km w linii prostej.</em></td><td>Po transferze do sieci Sellarondy można jechać dalej do Val Gardeny.</td></tr><tr data-weekplace="79"><th>7. Residence Valfassa<span>Canazei · ok. 950 m do wyciągu według Booking.</span></th><td>33 km · Belvedere–Col Rodella</td><td>Wejście przez Pecol i Belvedere. Do dolnej stacji Pecol ok. 0,9 km w linii prostej.</td><td>Przez sektor Arabby i Padon. Do Malga Ciapela ok. 11 km w linii prostej.</td><td>Przez Col Rodella i Passo Sella.</td></tr></tbody></table></div><p>Dystanse w linii prostej są orientacyjne i służą wyłącznie do porównania położenia. Trasa na nartach jest dłuższa i zależy od wybranych wyciągów. Odległości drogowe liczymy w jedną stronę od wskazanej miejscowości. Dla Panoramy punktem odniesienia jest centrum Falcade, a dla Civetty – Alleghe, do którego najpierw trzeba dojechać z Pecol. Marmolada oznacza tu kolejkę z Malga Ciapela na Punta Rocca. Powrót na nartach zależy od godzin pracy łączników i pogody.</p><h3>Mapa noclegów, wyciągów i Sellarondy</h3><p>Numery oznaczają noclegi, litery – punkty narciarskie. Wybierz znacznik, aby zobaczyć jego opis. Przybliż Falcade, żeby rozdzielić trzy sąsiednie obiekty.</p><p><b style="color:#ce5500">━ Sellaronda</b> · Linia pokazuje orientacyjny przebieg pętli wokół masywu Sella. Pomarańczowe oznaczenia na stoku prowadzą zgodnie z ruchem wskazówek zegara, zielone w przeciwnym kierunku. Warianty korzystają częściowo z różnych tras i wyciągów. Z Arabby można odbić w stronę Marmolady. <a href="https://www.dolomitisuperski.com/dam/jcr%3A5ee6268f-a09e-4046-a690-f673c77abda7/DSS_SellaRonda_2026-2027_web.pdf">Dokładna mapa obu wariantów (PDF 2026/27)</a></p><div id="mapViews" role="group" aria-label="Zasięg mapy"><button id="showLoop" type="button" aria-pressed="true">Pętla Sellaronda</button> <button id="showHotels" type="button" aria-pressed="false">Wszystkie noclegi</button></div><div id="skiMap" aria-label="Mapa Dolomitów z noclegami i punktami narciarskimi"></div><div id="mapKey"></div><details><summary>Mapy tras i źródła odległości</summary><p><a href="https://www.fassa.com/en/ski-lifts-slopes/ski-areas">Val di Fassa · kilometry tras</a> · <a href="https://www.arabba.it/files/content/1376127_55461_3_0/06-arabba-poster-valle-berann-2024-2025-low.pdf">Mapa Arabby i Marmolady</a> · <a href="https://www.dolomitisuperski.com/en/widgets/lifts">Dolomiti Superski · sektory i wyciągi</a> · <a href="https://www.valgardena.it/it/vacanze-invernali-dolomiti/piste-e-impianti/piste-aperte/">Val Gardena · trudność i otwarcie tras</a>.</p><p>Na spokojniejszą jazdę warto sprawdzić niebieskie odcinki w sektorze Plan de Gralba. Dojazd i powrót Sellarondą obejmują również trudniejsze odcinki.</p><p>Drogi: <a href="https://www.rome2rio.com/s/Falcade/Arabba">Falcade–Arabba</a> · <a href="https://www.rome2rio.com/s/Falcade/Malga-Ciapela">Falcade–Malga Ciapela</a> · <a href="https://www.rome2rio.com/s/Alleghe/Arabba">Alleghe–Arabba</a> · <a href="https://www.rome2rio.com/s/Alleghe/Malga-Ciapela">Alleghe–Malga Ciapela</a>.</p></details></section><h2>Włochy · Dolomiti Superski</h2><div id="grid"></div>
 <section id="francja"><h2>Francja · <span id="frDate"></span></h2>
 <p><a href="#early">Zmień termin</a> · <a href="#copy">Kopiuj zaznaczone oferty u góry strony</a></p>
 <p><b>Alpe d’Huez</b> · Z Auris i Vaujany można wjechać na trasy tego samego regionu. Nasłonecznione dolne stoki mogą po południu mięknąć.</p>
 <p><b>Tignes – Val d’Isère</b> · Obie stacje łączą trasy i wyciągi. Wysoko położone sektory dają większą szansę na twardy śnieg w marcu. Przy silnym wietrze połączenia mogą być zamknięte.</p>
 <aside id="frCrowd"></aside>
-<p>Kwoty za czwórkę obejmują składki obowiązkowe. Przy Espace Trans taksę podajemy osobno za cały pobyt. Kaucje są zwrotne. Przelicznik 4,20 zł/€. Ceny promocyjne i dostępność wymagają potwierdzenia u organizatora.</p>
-<div id="frGrid"></div>
+
+<div id="valdisere">
+<h2>Val d’Isère · 6–13 marca 2027</h2>
+<p>Najbliżej tras są <a href="#stay86">Chalet Bazel</a> z parkingiem i <a href="#stay87">Rond Point des Pistes I</a> w centrum. Numery na mapie odpowiadają ofertom. Oceny pochodzą z centrali Val d’Isère.</p>
+<p>Przy kursie 4,20 zł/€ podajemy orientacyjny koszt noclegu i karnetów. W oficjalnym systemie dla tych pięciu noclegów wyświetlała się zniżka 20% na karnet Tignes – Val d’Isère (300 km). Do kwot za nocleg doliczyliśmy po <a href="https://reservation.valdisere.com/forfait-de-ski-adulte.html">375 € za osobę na 6 dni z siódmym dniem gratis</a>. Wybierz termin i 4 dorosłych, potem dodaj karnety do noclegu. Przy pełnej stawce 468 € koszt dla grupy wzrośnie o ok. 1562 zł.</p>
+<div id="valMap" aria-label="Pięć apartamentów w Val d’Isère"></div><div id="valGrid"></div></div>
+<h2>Francja · pakiety biur podróży</h2><p>Kwoty za czwórkę obejmują składki obowiązkowe. Przy Espace Trans taksę podajemy osobno za cały pobyt. Kaucje są zwrotne. Przelicznik 4,20 zł/€. Ceny promocyjne i dostępność wymagają potwierdzenia u organizatora.</p><div id="frGrid"></div>
 <details><summary>Źródła informacji o trasach i feriach</summary><p><a href="https://skipass.alpedhuez.com/blog/preparer-sejour-alpe-dhuez/">Alpe d’Huez</a> · <a href="https://www.valdisere.com/en/val-disere-in-winter/skiing-winter-fun/ski-area-french-alps/">Tignes – Val d’Isère</a> · <a href="https://www.education.gouv.fr/calendrier-scolaire-100148">Kalendarz szkolny Francji</a></p></details></section><h3>Jak czytać porównanie?</h3><p>Opłaty uwzględnione w cenie podano przy ofertach. Do własnego budżetu dolicz dojazd, posiłki i inne usługi spoza wybranego pakietu. Rezydencje mogą zablokować zwrotną kaucję.</p><textarea hidden aria-label="Wybór do skopiowania" style="width:100%;height:140px"></textarea></main>
 <script>
 const data=[[72,"Canazei","Appartamenti Cercenà Deluxe",null,2924.6,"55 m² · sypialnia i sofa w salonie","Booking podaje 850 m do gondoli Canazei–Pecol.","Dolomiti Superski obejmuje całą Sellarondę. Cztery karnety dla dorosłych na 7–12 marca kosztują 1812 €. <a href=\"https://mydolomiti.dolomitisuperski.com/dam/jcr%3A92f51c2d-ec03-4c05-9a48-8cf67db8e301/Dolomiti_Superski_Comunicato_Stampa_Inverno_2026_27_Novita_Prezzi.pdf\">Cennik operatora</a>.","Na trasach wokół Belvedere spodziewamy się lepszych warunków rano. Przy gondoli i na łącznikach Sellarondy możliwe kolejki.","","Umiarkowany do dużego","Włochy · Booking","https://www.booking.com/Share-dW1kbo"],[71,"Val Cenis","Les Balcons de Val Cenis Le Haut",2589,1859,"Apartament","Pod rezydencję można wrócić na nartach przy wystarczającej pokrywie.","Val Cenis + jednodniowe wypady do innych stacji HMV. Między stacjami trzeba dojechać.","Dobre perspektywy. Zacienione trasy leśne pomagają przy odwilży i gorszej widoczności.","Umiarkowany","Mały","Nasz wybór","https://www.espacetrans.pl/autokarowe/val%20cenis%20autokar.html"],[70,"Valfréjus","La Turra",2509,1569,"Apartament","60 m do trasy i wyciągu Charmasson.","Valfréjus + HMV. Na urozmaicenie tygodnia warto zaplanować dojazdy do innych stacji.","Dobre powyżej 2000 m. Przy ociepleniu dolny zjazd może mięknąć.","Umiarkowany","Mały","Promocja wygasła","https://www.espacetrans.pl/autokarowe/val%20frejus%20autokar.html"],[65,"Auris","Les Balcons d’Auréa",3369,2199,"2 pokoje","Przy trasach, ok. 100 m do wyciągów.","Alpe d’Huez – Grand Galaxie. Dobry punkt startowy do zwiedzania większego regionu.","Wysoko zwykle dobrze. Na słonecznych stokach najlepiej jeździć rano.","Umiarkowany","Mały do umiarkowanego","Największa obniżka","https://www.espacetrans.pl/autokarowe/alpe%20d%27huez%20autokar.html"],[59,"Tignes","Le Hameau du Borsat",3539,2699,"Studio cab. → studio","Dojście do tras w Val Claret. Dokładną odległość warto potwierdzić.","Tignes i Val d’Isère. W drugim tygodniu cennik wskazuje zwykłe studio zamiast studio cabine.","Bardzo duża szansa na zimowy śnieg wysoko. Przy wietrze odsłonięte trasy mogą być zamykane.","Spory","Umiarkowany","Duży teren","https://www.espacetrans.pl/autokarowe/tignes%20autokar.html"],[55,"Val Thorens","ECO Residences",3239,2999,"Studio","Kilka budynków do wyboru. Potwierdź adres i dojście przed wpłatą.","Val Thorens i Orelle. Rozszerzenie na całe Trzy Doliny za dopłatą.","Bardzo dobre perspektywy dzięki wysokości stacji. Mało osłony przed wiatrem i mgłą.","Duży","Umiarkowany do dużego","Wysoka stacja","https://www.espacetrans.pl/autokarowe/val%20thorens%20autokar.html"],[54,"Les Menuires","Sowell Residences",3629,3669,"2 pokoje","Sektor Brelin, 1850 m. Do potwierdzenia dojście z konkretnego apartamentu.","Les Menuires i Saint-Martin-de-Belleville. Karnet podstawowy nie obejmuje całych Trzech Dolin.","Dobre w górnych sektorach. Niżej po południu możliwy mokry śnieg.","Spory","Umiarkowany","Taniej w lutym","https://www.espacetrans.pl/autokarowe/trzy%20doliny%20autokar.html"]], money=x=>x.toLocaleString('pl-PL')+' zł', selected=new Set(), q=s=>document.querySelector(s);
@@ -248,7 +253,113 @@ function frenchCard(offer) {
     <button data-id="${id}" aria-pressed="${selected.has(id)}">${selected.has(id)?'✓ Wybrano':'+ Wybierz'}</button></footer>
   </article>`;
 }
+const valStays = [
+  {
+    "id": 86,
+    "house": "Chalet Bazel · Galise",
+    "rent": 1340,
+    "room": "Le Fornet · 35 m² · 4,33/5 (6 opinii)",
+    "access": "100 m do kolejki Le Fornet. Do centrum kursuje bezpłatny skibus.",
+    "extras": "Dwa pojedyncze łóżka w sypialni i dwa miejsca na wysuwanym łóżku w salonie. Parking, pościel i ręczniki w cenie. Sprzątanie własne lub 80 €. Kaucja 200 €.",
+    "taxIncluded": false,
+    "coords": [
+      45.44937,
+      7.01048
+    ],
+    "url": "https://reservation.valdisere.com/chalet-bazel-galise-2-pieces-de-35m-pour-4-personnes.html"
+  },
+  {
+    "id": 87,
+    "house": "Rond Point des Pistes I · RPPI15",
+    "rent": 1313.64,
+    "room": "Centrum · 23–24 m² · 3/5 (2 opinie)",
+    "access": "Około 100 m do tras. Obiekt przy stoku, 500 m od centrum.",
+    "extras": "Łóżko podwójne i wysuwane łóżko dla dwóch osób w salonie. W cenie pościel, ręczniki i sprzątanie poza kuchnią. Nocleg 1265 € + 24 € prowizji i 24,64 € taksy. Parking osobno.",
+    "taxIncluded": true,
+    "coords": [
+      45.445145,
+      6.97765
+    ],
+    "url": "https://reservation.valdisere.com/2-pieces-rond-point-des-pistes-i.html"
+  },
+  {
+    "id": 88,
+    "house": "Portillo · POR847",
+    "rent": 1231,
+    "room": "Centrum · 27 m² · 3/5 (2 opinie)",
+    "access": "700 m do tras. Najniższa cena wśród tych pięciu ofert.",
+    "extras": "Dwa miejsca na wysuwanej sofie oraz łóżko piętrowe przy wejściu. Pościel i ręczniki w cenie.",
+    "taxIncluded": false,
+    "coords": [
+      45.452682,
+      6.973913
+    ],
+    "url": "https://reservation.valdisere.com/studio-portillo-1.html"
+  },
+  {
+    "id": 89,
+    "house": "Studio BOUQ02",
+    "rent": 1325,
+    "room": "Wschodnia część centrum · 30 m² · 3,5/5 (4 opinie)",
+    "access": "300 m do tras. Prywatne miejsce parkingowe na zewnątrz.",
+    "extras": "Rozkładana sofa i łóżko piętrowe za zasłoną. Pościel i ręczniki w cenie. Kaucja 500 €.",
+    "taxIncluded": false,
+    "coords": [
+      45.44794,
+      6.98292
+    ],
+    "url": "https://reservation.valdisere.com/bouq02-studio-cabine-30-m-pour-4-personnes.html"
+  },
+  {
+    "id": 90,
+    "house": "Village Vacances Cévéo · 114681",
+    "rent": 1274,
+    "room": "Zachodnia część stacji · 32 m² · 3,63/5 (8 opinii)",
+    "access": "750 m do tras. Bezpłatny skibus w pobliżu i parking na miejscu.",
+    "extras": "Podwójna sofa i łóżko piętrowe. Wypożyczenie pościeli 10 €/os., ręczników 9 €/os. Usługa sprzątania 52–72 €.",
+    "taxIncluded": false,
+    "coords": [
+      45.45412,
+      6.97088
+    ],
+    "url": "https://reservation.valdisere.com/appartement-4-pers.html"
+  }
+];
+const valTotal = stay => Math.round((stay.rent + 4 * 375) * 4.20);
+let valMap;
+function showValMap() {
+  if (!w || !window.L) return;
+  if (!valMap) {
+    valMap = L.map('valMap',{scrollWheelZoom:false,zoomSnap:0.1});
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(valMap);
+    valStays.forEach((stay,index)=>{
+      const icon = L.divIcon({className:'',html:'<span class="geoPin">'+(index+1)+'</span>',iconSize:[25,25],iconAnchor:[12,12]});
+      L.marker(stay.coords,{icon,title:stay.house}).addTo(valMap)
+        .bindPopup('<a href="#stay'+stay.id+'">'+stay.house+'</a><br>'+stay.access);
+    });
+  }
+  valMap.invalidateSize();
+  valMap.fitBounds(valStays.map(stay=>stay.coords),{padding:[28,28],animate:false});
+}
+function valCard(stay,index) {
+  const total = valTotal(stay);
+  const chosen = selected.has(stay.id);
+  return `<article id="stay${stay.id}">
+    <b>Val d’Isère · 6–13 marca</b>
+    <h3>${index+1}. ${stay.house}</h3><em>${stay.room}</em><hr>
+    <strong>ok. ${money(total)}</strong><em>za 4 osoby · ok. ${money(Math.round(total/4))} / os.</em>
+    <p>${stay.rent.toLocaleString('pl-PL')} € za nocleg + 4 × 375 € za skipassy. ${stay.taxIncluded?'Taksa w kwocie noclegu.':'Taksa do potwierdzenia.'}</p>
+    <small>Dostęp do stoku</small><p>${stay.access}</p>
+    <details><summary>Łóżka i dopłaty</summary><p>${stay.extras}</p></details>
+    <footer><a href="${stay.url}" target="_blank" rel="noopener">Oferta ↗</a>
+    <button data-id="${stay.id}" aria-pressed="${chosen}">${chosen?'✓ Wybrano':'+ Wybierz'}</button></footer>
+  </article>`;
+}
 function renderFrance() {
+  q('#valdisere').hidden = !w;
+  q('#valJump').hidden = !w;
+  q('#valGrid').innerHTML = w ? valStays.map(valCard).join('') : '';
+  showValMap();
   const available = frenchOffers.filter(offer => offer.prices[w] != null);
   q('#frGrid').innerHTML = available.map(frenchCard).join('');
   q('#frDate').textContent = w ? '6–13 marca' : '27 lutego – 6 marca';
@@ -270,13 +381,15 @@ renderFrance();
 document.querySelectorAll('[data-weekplace]').forEach(row=>row.hidden=!w && !['73','74'].includes(row.dataset.weekplace));
 drawSkiMap(w);
 q('#copy').textContent='Kopiuj wybór ('+selected.size+')';q('textarea').hidden=true}
-for(const [i,s] of ['#early','#late'].entries())q(s).onclick=()=>{w=i;for(const offer of frenchOffers) if(!offer.prices[w]) selected.delete(offer.id);if (!w) [72,...italianOffers.map(offer => offer[0])].forEach(id => selected.delete(id));history.replaceState(null,'',w?'#marzec':'#luty');render()};
-q('#frGrid').onclick=q('#grid').onclick=e=>{let id=+e.target.dataset.id;if(!id)return;selected.has(id)?selected.delete(id):selected.add(id);e.target.textContent=selected.has(id)?'✓ Wybrano':'+ Wybierz';e.target.setAttribute('aria-pressed',selected.has(id));q('#copy').textContent='Kopiuj wybór ('+selected.size+')'};
+for(const [i,s] of ['#early','#late'].entries())q(s).onclick=()=>{w=i;for(const offer of frenchOffers) if(!offer.prices[w]) selected.delete(offer.id);if (!w) [72,...valStays.map(stay=>stay.id),...italianOffers.map(offer => offer[0])].forEach(id => selected.delete(id));history.replaceState(null,'',w?'#marzec':'#luty');render()};
+q('#valGrid').onclick=q('#frGrid').onclick=q('#grid').onclick=e=>{let id=+e.target.dataset.id;if(!id)return;selected.has(id)?selected.delete(id):selected.add(id);e.target.textContent=selected.has(id)?'✓ Wybrano':'+ Wybierz';e.target.setAttribute('aria-pressed',selected.has(id));q('#copy').textContent='Kopiuj wybór ('+selected.size+')'};
 q('#copy').onclick=async()=>{if(!selected.size){q('#copy').textContent='Najpierw wybierz stację';return}let s=['Narty 2027 · '+q('nav [aria-pressed=true]').textContent+' · 4 osoby · 7 nocy i 6 dni jazdy',...data.filter(r=>selected.has(r[0])).map(r=>r[1]+' — '+(r[0]===72?'ok. ':'')+money(r[3+w]*4)+(r[0]===70?' (promocja wygasła)':'')),...italianOffers.filter(offer => selected.has(offer[0])).map(offer => {
   const [pass, total] = italianPrice(offer);
   return offer[1]+' — '+pass+' — '+groupPrice(total)+offer[5];
 }),...frenchOffers.filter(o=>selected.has(o.id)).map(o=>{
   const price = frenchPrice(o);
   return o.town+' · '+o.house+' — '+o.pass+' — '+money(price.total)+price.extra+' '+o.url;
-}),'Ceny do potwierdzenia','https://wdobrymkierunku.eu/narty-marzec-2027/'+(w?'#marzec':'#luty')].join('\n');try{await navigator.clipboard.writeText(s);q('#copy').textContent='Skopiowano ✓'}catch{let t=q('textarea');t.hidden=false;t.value=s;t.focus();t.select()}};render()
-</script><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer onload="drawSkiMap(w)"></script></html>
+}),...valStays.filter(stay=>w && selected.has(stay.id)).map(stay=>
+  'Val d’Isère · '+stay.house+' — '+valPass+' z rabatem 20% — ok. '+money(valTotal(stay))+(stay.taxIncluded?' z taksą':' + ewentualna taksa')+' '+stay.url
+),'Ceny do potwierdzenia','https://wdobrymkierunku.eu/narty-marzec-2027/'+(w?'#marzec':'#luty')].join('\n');try{await navigator.clipboard.writeText(s);q('#copy').textContent='Skopiowano ✓'}catch{let t=q('textarea');t.hidden=false;t.value=s;t.focus();t.select()}};render()
+</script><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer onload="drawSkiMap(w);showValMap()"></script></html>
