@@ -1,12 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="pl">
   <title>W Dobrym Kierunku — góry, szlaki i dobry plan</title>
-  <subtitle>Praktyczne porównania tras na Babią Górę, Rysy, Giewont i Śnieżkę oraz przewodniki po Orlej Perci i Świnicy, a także wypadki na Orlej Perci według danych TOPR.</subtitle>
+  <subtitle>Praktyczne porównania tras na Babią Górę, Rysy, Giewont i Śnieżkę oraz przewodniki po Orlej Perci i Świnicy, a także wypadki na Orlej Perci według danych TOPR i lawina pod Rysami z 2003 roku.</subtitle>
   <link href="https://wdobrymkierunku.eu/" rel="alternate" type="text/html"/>
   <link href="https://wdobrymkierunku.eu/feed.xml" rel="self" type="application/atom+xml"/>
   <id>https://wdobrymkierunku.eu/</id>
-  <updated>2026-11-20T12:00:00Z</updated>
+  <updated>2026-12-20T10:00:00Z</updated>
   <author><name>Zbigniew Puchała</name><uri>https://wdobrymkierunku.eu/autor.html</uri></author>
+  <entry>
+    <title>Lawina pod Rysami, 28 stycznia 2003: akcja TOPR, poszukiwania i wyrok</title>
+    <link href="https://wdobrymkierunku.eu/odcinki/rysy-wypadki.html" rel="alternate"/>
+    <id>https://wdobrymkierunku.eu/odcinki/rysy-wypadki.html</id>
+    <published>2026-12-19T00:00:00+01:00</published>
+    <updated>2026-12-20T10:00:00Z</updated>
+    <link href="https://youtu.be/IyDG4HUZYss" rel="related" type="text/html"/>
+    <summary>Lawina pod Rysami z 28 stycznia 2003 roku krok po kroku: telefon ze schroniska nad Morskim Okiem, akcja TOPR nad Czarnym Stawem, wiosenne poszukiwania, opinia biegłych i wyrok — oraz trzy inne wyprawy ratunkowe na Rysach: 1909, 1936 i 2021. Film „Lawina pod Rysami | 985 zgłoś się” na YouTube.</summary>
+  </entry>
   <entry>
     <title>Orla Perć: gdzie dochodziło do śmiertelnych wypadków i dlaczego?</title>
     <link href="https://wdobrymkierunku.eu/odcinki/orla-perc-wypadki.html" rel="alternate"/>
